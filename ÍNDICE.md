@@ -1,6 +1,6 @@
 # Índice
 
-- [Dispõe sobre a proteção de dados pessoais e altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet).](outros/ementa.md)
+- [Lei Geral de Proteção de Dados Pessoais (LGPD).](outros/ementa.md)
 - [O PRESIDENTE DA REPÚBLICA](outros/preâmbulo.md)
 - [CAPÍTULO I · DISPOSIÇÕES PRELIMINARES](outros/Capítulo-1.md)
 - [Art. 1º](art-001.md)
@@ -90,6 +90,7 @@
 - [Art. 55-I.](art-055-I.md)
 - [Art. 55-J.](art-055-J.md)
 - [Art. 55-K.](art-055-K.md)
+- [Art. 55-L.](art-055-L.md)
 - [Art. 56.](art-056.md)
 - [Art. 57.](art-057.md)
 - [Seção II · Do Conselho Nacional de Proteção de Dados Pessoais e da Privacidade](Capítulo-09/secao-002.md)
@@ -100,6 +101,7 @@
 - [CAPÍTULO X · DISPOSIÇÕES FINAIS E TRANSITÓRIAS](outros/Capítulo-10.md)
 - [Art. 60.](art-060.md)
 - [Art. 61.](art-061.md)
+- [Art. 62.](art-062.md)
 - [Art. 63.](art-063.md)
 - [Art. 64.](art-064.md)
 - [Art. 65.](art-065.md)

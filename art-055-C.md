@@ -1,6 +1,6 @@
 ## Art. 55-C.
 
-ANPD é composta por:
+A ANPD é composta de:
 
 I – Conselho Diretor, órgão máximo de direção;
 

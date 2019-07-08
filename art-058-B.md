@@ -10,4 +10,4 @@ III – sugerir ações a serem realizadas pela ANPD;
 
 IV – elaborar estudos e realizar debates e audiências públicas sobre a proteção de dados pessoais e da privacidade; e
 
-V – disseminar o conhecimento sobre a proteção de dados pessoais e da privacidade à população em geral.
+V – disseminar o conhecimento sobre a proteção de dados pessoais e da privacidade à população.
