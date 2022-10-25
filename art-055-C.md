@@ -10,6 +10,6 @@ III – Corregedoria;
 
 IV – Ouvidoria;
 
-V – Procuradoria; e
+V-A – Procuradoria; e
 
 VI – unidades administrativas e unidades especializadas necessárias à aplicação do disposto nesta Lei.
